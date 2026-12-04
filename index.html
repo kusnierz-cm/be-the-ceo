@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Be the CEO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Gaegu:wght@400;700&family=Nunito:wght@500;700;800&display=swap">
+<style>
+/* VOICE occasion: a fun first episode of a webtoon, read on a phone
+   IDEA a vertical-scroll manhwa chapter: panels, gutters, speech bubbles, sound effects
+   PICTURE drawn panels: the promotion, the Drive city, the battery container, the humming crystal, four doors, a quest map
+   COLOUR white gutters and black ink; scene fields of coral, deep teal, charge yellow and crystal violet
+   TYPE Bangers for titles and sound effects, Gaegu for speech, Nunito for captions
+   LAYOUT one 680px strip centred on a soft ground; panels stack full width, bubbles sit in their own rows so nothing collides */
+:root{color-scheme:light;--page:#efe9df;--paper:#fff;--ink:#16141a;--muted:#5b5662;--coral:#ff6b5b;--teal:#0f4c5c;--teal2:#1f7a8c;--charge:#ffd23f;--violet:#6c4bf4;--sky:#ffe9d6;--line:3px}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--page);color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+.strip{max-width:680px;margin:0 auto;background:var(--paper);padding:16px max(14px,3vw) 40px;box-shadow:0 0 0 1px #d9d2c6}
+.panel{position:relative;border:var(--line) solid var(--ink);border-radius:6px;overflow:hidden;margin:0 0 22px;background:var(--sky)}
+.panel svg.art{display:block;width:100%;height:auto}
+.cap{background:var(--charge);border:2px solid var(--ink);display:inline-block;padding:6px 12px;font-weight:800;font-size:15px;margin:12px 12px 0;transform:rotate(-1deg)}
+.cap.dark{background:var(--ink);color:#fff}
+.row{display:flex;gap:10px;padding:12px 12px 0;flex-wrap:wrap}
+.row.end{justify-content:flex-end}
+.bub{position:relative;background:#fff;border:2.5px solid var(--ink);border-radius:22px;padding:10px 16px;font:700 20px/1.25 Gaegu,cursive;max-width:88%}
+.bub.c{border-color:#9a5a12;background:#fff8ec}
+.bub::after{content:"";position:absolute;bottom:-12px;left:28px;border:10px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.row.end .bub::after{left:auto;right:28px}
+.bub.c::after{border-top-color:#9a5a12}
+.who{display:block;font:800 12px/1 Nunito,sans-serif;color:var(--muted);margin-bottom:4px}
+.sfx{font-family:Bangers,Impact,sans-serif;letter-spacing:.02em;fill:var(--ink)}
+.chap{font-family:Bangers,Impact,sans-serif;font-size:clamp(30px,7vw,44px);line-height:1.05;margin:28px 2px 12px;letter-spacing:.01em}
+.chap small{display:block;font:800 14px/1 Nunito,sans-serif;color:var(--coral);letter-spacing:0;margin-bottom:6px}
+p.narr{margin:0 0 18px;font-size:17px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="strip">
+
+<style>
+.cover{background:var(--coral);text-align:center;padding:20px 12px 0}
+.cover h1{font-family:Bangers,Impact,sans-serif;font-size:clamp(58px,15vw,104px);line-height:.95;margin:6px 0 4px;color:#fff;-webkit-text-stroke:2px var(--ink);text-shadow:5px 5px 0 var(--ink)}
+.cover p{margin:0;font-weight:800;color:var(--ink)}
+.spin.in{animation:spin 1.1s cubic-bezier(.2,1.4,.4,1)}
+@keyframes spin{from{transform:rotate(-540deg) scale(.2)}to{transform:none}}
+.badgeg{transform-box:fill-box;transform-origin:center}
+</style>
+<section class="panel cover" aria-label="Cover">
+  <p>KCM Software Department · Episode 1</p>
+  <h1>Be the CEO</h1>
+  <p>A one-week quest · starts Monday 8 December</p>
+  <svg class="art" viewBox="0 0 600 330" role="img" aria-label="An intern stands under a spinning CEO badge, with Chanakya watching">
+    <defs>
+      <symbol id="intern" viewBox="0 0 100 170">
+        <ellipse cx="50" cy="164" rx="34" ry="6" fill="#000" opacity=".18"/>
+        <path d="M18 160 L22 92 Q50 78 78 92 L82 160 Z" fill="#ff8a5c" stroke="#16141a" stroke-width="3"/>
+        <path d="M36 92 Q50 104 64 92" fill="none" stroke="#16141a" stroke-width="3"/>
+        <rect x="40" y="118" width="20" height="14" rx="3" fill="#ffd9c2" stroke="#16141a" stroke-width="2.5"/>
+        <circle cx="50" cy="56" r="26" fill="#e7b38c" stroke="#16141a" stroke-width="3"/>
+        <path d="M24 54 Q26 26 50 26 Q76 26 76 52 Q66 40 50 42 Q34 40 24 54 Z" fill="#2a2228" stroke="#16141a" stroke-width="3"/>
+        <circle cx="41" cy="60" r="3" fill="#16141a"/><circle cx="59" cy="60" r="3" fill="#16141a"/>
+        <path d="M43 70 Q50 76 57 70" fill="none" stroke="#16141a" stroke-width="2.5" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="chanakya" viewBox="0 0 120 200">
+        <ellipse cx="60" cy="194" rx="42" ry="7" fill="#000" opacity=".18"/>
+        <path d="M20 190 L28 96 Q60 80 92 96 L100 190 Z" fill="#f2994a" stroke="#16141a" stroke-width="3"/>
+        <path d="M34 92 L78 190 L60 190 L28 110 Z" fill="#fff3e0" stroke="#16141a" stroke-width="2.5"/>
+        <circle cx="60" cy="56" r="27" fill="#c68b59" stroke="#16141a" stroke-width="3"/>
+        <path d="M58 29 Q56 14 68 10 Q64 20 66 30" fill="#2a2228" stroke="#16141a" stroke-width="2.5"/>
+        <path d="M36 66 Q38 100 60 104 Q82 100 84 66 Q72 78 60 76 Q48 78 36 66 Z" fill="#eceae6" stroke="#16141a" stroke-width="3"/>
+        <path d="M45 54 Q50 50 55 54 M65 54 Q70 50 75 54" fill="none" stroke="#16141a" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M43 47 L54 45 M66 45 L77 47" stroke="#eceae6" stroke-width="3" stroke-linecap="round"/>
+        <rect x="74" y="118" width="34" height="14" rx="5" fill="#fff8e1" stroke="#16141a" stroke-width="2.5" transform="rotate(-18 91 125)"/>
+      </symbol>
+      <symbol id="badge" viewBox="0 0 100 100">
+        <path d="M50 4 L61 30 L90 32 L67 51 L75 80 L50 64 L25 80 L33 51 L10 32 L39 30 Z" fill="#ffd23f" stroke="#16141a" stroke-width="4" stroke-linejoin="round"/>
+        <text x="50" y="56" text-anchor="middle" font-family="Bangers, Impact" font-size="22" fill="#16141a">CEO</text>
+      </symbol>
+    </defs>
+    <path d="M0 330 L0 250 Q300 200 600 250 L600 330 Z" fill="#e5533f"/>
+    <g fill="#fff" opacity=".9"><path d="M300 40 l8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8z"/></g>
+    <g class="badgeg spin"><use href="#badge" x="215" y="6" width="150" height="150"/></g>
+    <use href="#intern" x="200" y="120" width="170" height="210"/>
+    <use href="#chanakya" x="410" y="90" width="150" height="240"/>
+    <text class="sfx" x="40" y="110" font-size="48" transform="rotate(-10 40 110)">SHING!</text>
+  </svg>
+</section>
+
+<h2 class="chap"><small>Chapter 1</small>The Promotion</h2>
+<style>
+.desk{background:#fde7c9}
+.slide.in{animation:slide .9s ease-out}
+@keyframes slide{from{transform:translateX(-120%) rotate(-8deg)}to{transform:none}}
+.letter{transform-box:fill-box}
+</style>
+<section class="panel desk">
+  <span class="cap">Monday, 9:02 am. An ordinary desk. An ordinary laptop.</span>
+  <svg class="art" viewBox="0 0 600 260" role="img" aria-label="A letter slides across the desk towards the intern">
+    <rect x="0" y="190" width="600" height="70" fill="#c98b5a"/>
+    <rect x="70" y="96" width="170" height="104" rx="8" fill="#2c2c34" stroke="#16141a" stroke-width="3"/>
+    <rect x="82" y="108" width="146" height="80" rx="4" fill="#7fd1c7"/>
+    <path d="M52 200 H258 L246 212 H64 Z" fill="#45454f" stroke="#16141a" stroke-width="3"/>
+    <g class="letter slide">
+      <rect x="300" y="112" width="230" height="120" rx="4" fill="#fffdf6" stroke="#16141a" stroke-width="3" transform="rotate(-4 415 172)"/>
+      <text x="320" y="150" font-family="Gaegu, cursive" font-weight="700" font-size="22" fill="#16141a" transform="rotate(-4 415 172)">For one week,</text>
+      <text x="320" y="178" font-family="Gaegu, cursive" font-weight="700" font-size="22" fill="#16141a" transform="rotate(-4 415 172)">you are the CEO of KCM.</text>
+      <circle cx="500" cy="212" r="14" fill="#e5533f" stroke="#16141a" stroke-width="2.5"/>
+    </g>
+    <text class="sfx" x="380" y="70" font-size="40">FWOOSH</text>
+  </svg>
+</section>
+<section class="panel" style="background:#fff4e4">
+  <div class="row"><div class="bub"><span class="who">You</span>Wait. Me? I just set up my laptop.</div></div>
+  <div class="row end"><div class="bub c"><span class="who">Chanakya</span>I am Chanakya. Kings came to me for strategy. This week, you rule, and I advise.</div></div>
+  <svg class="art" viewBox="0 0 600 220" role="img" aria-label="Chanakya appears beside the intern">
+    <rect x="0" y="180" width="600" height="40" fill="#f6d9b5"/>
+    <use href="#intern" x="110" y="40" width="110" height="160"/>
+    <use href="#chanakya" x="360" y="10" width="130" height="210"/>
+    <g fill="#ffd23f" stroke="#16141a" stroke-width="2"><path d="M330 40 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z"/><path d="M520 70 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/></g>
+  </svg>
+  <div class="row end" style="padding-bottom:14px"><div class="bub c"><span class="who">Chanakya</span>Not "what can I build?" A CEO asks "what does the business need?"</div></div>
+</section>
+
+<h2 class="chap"><small>Chapter 2</small>The Kingdom</h2>
+<p class="narr">KCM's Drive is filed by function. Every folder is a district of the company, and this week the whole city is open to you.</p>
+<style>
+.city{background:var(--teal)}
+.city .cap{margin-bottom:6px}
+.win{fill:#2b6f7f;transition:fill .5s}
+.city.in .win{fill:#ffd23f}
+.d-label{font:800 13px Nunito,sans-serif;fill:#fff}
+.d-name{font:700 11.5px Nunito,sans-serif;fill:#cfe9ee}
+.legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px;background:#0b3b47;margin:0}
+.legend div{background:#12586a;border-radius:8px;padding:8px 10px;color:#fff;font-size:14px;line-height:1.35}
+.legend b{display:block;color:var(--charge);font-size:13px}
+@media(max-width:420px){.legend{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="panel city" id="city">
+  <span class="cap">The Drive, seen from the sky</span>
+  <svg class="art" viewBox="0 0 600 290" role="img" aria-label="A city of eight districts, one per Drive folder, with lights coming on">
+    <defs><pattern id="wins" width="16" height="18" patternUnits="userSpaceOnUse"><rect class="win" x="3" y="4" width="8" height="9" rx="1"/></pattern></defs>
+    <circle cx="520" cy="54" r="26" fill="#ffe9a8"/>
+    <rect x="0" y="246" width="600" height="44" fill="#0b3b47"/>
+    <g stroke="#16141a" stroke-width="2.5">
+      <path d="M18 246 V120 L48 96 L78 120 V246 Z" fill="#1b6c80"/><rect x="18" y="130" width="60" height="110" fill="url(#wins)" stroke="none"/>
+      <rect x="92" y="150" width="58" height="96" fill="#1b6c80"/><rect x="92" y="156" width="58" height="84" fill="url(#wins)" stroke="none"/>
+      <path d="M164 246 V110 H232 V246 Z" fill="#23849a"/><rect x="164" y="116" width="68" height="124" fill="url(#wins)" stroke="none"/>
+      <path d="M246 246 V170 Q276 150 306 170 V246 Z" fill="#1b6c80"/><rect x="250" y="176" width="52" height="64" fill="url(#wins)" stroke="none"/>
+      <path d="M320 246 V136 L352 116 L384 136 V246 Z" fill="#23849a"/><rect x="320" y="142" width="64" height="98" fill="url(#wins)" stroke="none"/>
+      <rect x="398" y="160" width="70" height="86" fill="#1b6c80"/><rect x="398" y="166" width="70" height="74" fill="url(#wins)" stroke="none"/>
+      <path d="M482 246 V200 L496 184 L512 204 L526 190 V246 Z" fill="#3e5560"/>
+      <rect x="540" y="146" width="48" height="100" fill="#23849a"/><rect x="540" y="152" width="48" height="88" fill="url(#wins)" stroke="none"/>
+    </g>
+    <text class="d-label" x="48" y="268" text-anchor="middle">01</text><text class="d-label" x="121" y="268" text-anchor="middle">02</text><text class="d-label" x="198" y="268" text-anchor="middle">03</text><text class="d-label" x="276" y="268" text-anchor="middle">04</text><text class="d-label" x="352" y="268" text-anchor="middle">05</text><text class="d-label" x="433" y="268" text-anchor="middle">06</text><text class="d-label" x="504" y="268" text-anchor="middle">07</text><text class="d-label" x="564" y="268" text-anchor="middle">08</text>
+  </svg>
+  <div class="legend">
+    <div><b>01 · The Castle</b>Corporate, legal and compliance: the rules we live by</div>
+    <div><b>02 · The Treasury</b>Finance and investment: where money comes from and goes</div>
+    <div><b>03 · The Workshop</b>Product, engineering and IP: what we build and how well it works</div>
+    <div><b>04 · The Market</b>Marketing, sales and comms: who we sell to and what we promise</div>
+    <div><b>05 · The Academy</b>Research, grants and universities: what we're discovering</div>
+    <div><b>06 · The Streets</b>Project database: what's actually happening day to day</div>
+    <div><b>07 · The Ruins</b>Archive: what we tried before, and why it stopped</div>
+    <div><b>08 · The Library</b>Directory and inventory: search all 2,646 records</div>
+  </div>
+  <div class="row" style="padding-bottom:14px;background:var(--teal)"><div class="bub c"><span class="who">Chanakya</span>A promise in the Market is only as strong as the proof in the Workshop and the gold in the Treasury. Walk across districts.</div></div>
+</section>
+
+<h2 class="chap"><small>Chapter 3</small>Today's Treasure</h2>
+<p class="narr">KCM earns its money today from industrial battery storage, delivered, installed and documented for commercial and industrial sites.</p>
+<style>
+.yard{background:#fff3c4}
+.drive.in{animation:drive 1.4s cubic-bezier(.2,.8,.3,1)}
+@keyframes drive{from{transform:translateX(-70%)}to{transform:none}}
+.fill{transform-box:fill-box;transform-origin:left center}
+.yard.in .fill{animation:charge 2.2s ease-out .6s both}
+@keyframes charge{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}
+.card{background:#fff;border:2.5px solid var(--ink);border-radius:10px;padding:12px;box-shadow:4px 4px 0 var(--ink)}
+.card h3{margin:0 0 2px;font:800 16px/1.2 Nunito,sans-serif}
+.card .price{font-family:Bangers,Impact,sans-serif;font-size:28px;line-height:1.1;color:var(--coral);white-space:nowrap}
+.card p{margin:4px 0 0;font-size:14px;line-height:1.4}
+@media(max-width:460px){.offers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="panel yard" id="yard">
+  <svg class="art" viewBox="0 0 600 230" role="img" aria-label="A 5 MWh battery container rolls in on a truck and charges up">
+    <rect x="0" y="196" width="600" height="34" fill="#d9b85a"/>
+    <g class="drive">
+      <rect x="70" y="70" width="330" height="112" rx="4" fill="#0f4c5c" stroke="#16141a" stroke-width="3"/>
+      <g stroke="#0a3540" stroke-width="4"><path d="M100 78 V174 M130 78 V174 M160 78 V174 M190 78 V174 M220 78 V174 M250 78 V174 M280 78 V174 M310 78 V174 M340 78 V174 M370 78 V174"/></g>
+      <rect x="130" y="104" width="210" height="44" rx="6" fill="#fff" stroke="#16141a" stroke-width="3"/>
+      <rect class="fill" x="134" y="108" width="202" height="36" rx="4" fill="#ffd23f"/>
+      <text x="235" y="134" text-anchor="middle" font-family="Bangers, Impact" font-size="24" fill="#16141a">5 MWh</text>
+      <path d="M400 112 H470 L500 146 V182 H400 Z" fill="#ff6b5b" stroke="#16141a" stroke-width="3"/>
+      <rect x="418" y="122" width="40" height="24" rx="3" fill="#bfe6f0" stroke="#16141a" stroke-width="2.5"/>
+      <g fill="#2c2c34" stroke="#16141a" stroke-width="3"><circle cx="120" cy="190" r="17"/><circle cx="330" cy="190" r="17"/><circle cx="450" cy="190" r="17"/></g>
+    </g>
+    <text class="sfx" x="510" y="80" font-size="36" transform="rotate(8 510 80)">VRRRM</text>
+  </svg>
+  <div class="offers">
+    <div class="card"><h3>Industrial Battery Storage Unit</h3><div class="price">£500,000</div><p>One 5 MWh container (5,016 kWh rated). Shipping and installation included; delivery in 2–4 months.</p></div>
+    <div class="card"><h3>Assessment &amp; Energy Audit</h3><div class="price">£50,000</div><p>Does storage fit this site? Done within a month, credited in full against a unit ordered within 12 months.</p></div>
+    <div class="card"><h3>KCM Energy Parks</h3><div class="price">Custom</div><p>Multi-unit, modular or infrastructure-scale projects. The enquiry is free.</p></div>
+    <div class="card"><h3>Best-Price Challenge</h3><div class="price">Free</div><p>Already holding a competitor's quote? We compare specs, delivery, warranty and terms.</p></div>
+  </div>
+  <div class="row end" style="padding-bottom:14px"><div class="bub"><span class="who">You</span>Half a million per container. So every enquiry matters.</div></div>
+</section>
+
+<h2 class="chap"><small>Chapter 4</small>The Crystal of Tomorrow</h2>
+<style>
+.lab{background:#241a4a}
+.lab .cap{background:#b9a8ff}
+.shake{transform-box:fill-box;transform-origin:center}
+.lab.in .shake{animation:shake .18s linear infinite}
+@keyframes shake{0%,100%{transform:translate(0,0)}25%{transform:translate(2px,-1px)}75%{transform:translate(-2px,1px)}}
+.lab.in .glow{animation:pulse 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.12);opacity:.7}}
+.spark{stroke-dasharray:10 18}
+.lab.in .spark{animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-56}}
+.lab.in .led{animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+.lab p{color:#ece8ff;margin:0;padding:12px 14px 0;font-size:16px}
+</style>
+<section class="panel lab" id="lab">
+  <span class="cap">The research wing. Something is humming.</span>
+  <svg class="art" viewBox="0 0 600 240" role="img" aria-label="A shaking machine makes a crystal glow, and sparks flow along a wire to a sensor that lights up">
+    <rect x="0" y="200" width="600" height="40" fill="#170f33"/>
+    <g class="shake">
+      <rect x="40" y="110" width="150" height="90" rx="10" fill="#5b5f6b" stroke="#16141a" stroke-width="3"/>
+      <circle cx="90" cy="155" r="22" fill="#3a3d46" stroke="#16141a" stroke-width="3"/><circle cx="150" cy="155" r="14" fill="#3a3d46" stroke="#16141a" stroke-width="3"/>
+    </g>
+    <text class="sfx" x="40" y="96" font-size="30" style="fill:#ffd23f">BRRRZZ</text>
+    <circle class="glow" cx="270" cy="150" r="46" fill="#6c4bf4" opacity=".35"/>
+    <path d="M270 104 L298 140 L284 196 H256 L242 140 Z" fill="#8f74ff" stroke="#16141a" stroke-width="3"/>
+    <path d="M270 104 L284 196 M242 140 H298" stroke="#d9cfff" stroke-width="2"/>
+    <path d="M190 150 H226" stroke="#ffd23f" stroke-width="4"/>
+    <path class="spark" d="M300 150 C360 150 380 100 440 100 S500 150 520 150" fill="none" stroke="#ffd23f" stroke-width="5" stroke-linecap="round"/>
+    <rect x="500" y="120" width="70" height="80" rx="10" fill="#e8e6f0" stroke="#16141a" stroke-width="3"/>
+    <circle class="led" cx="535" cy="146" r="9" fill="#3cf0a0" stroke="#16141a" stroke-width="2.5"/>
+    <path d="M518 172 H552 M518 184 H546" stroke="#9a96a8" stroke-width="3"/>
+  </svg>
+  <p>KCM's Mk-X programme is building a modular piezoelectric module that turns vibration, pressure and movement into electricity.</p>
+  <p>The aim is not to replace batteries. It is a power layer for low-power devices on pumps, engines and remote sensors, so they run for longer with less maintenance.</p>
+  <div class="row end" style="padding-bottom:14px"><div class="bub c"><span class="who">Chanakya</span>Batteries store energy. The crystal harvests it. A wise ruler asks where the two kingdoms meet.</div></div>
+</section>
+
+<h2 class="chap"><small>Chapter 5</small>The Five Questions</h2>
+<style>
+.school{background:#fff4e4}
+.qs{list-style:none;margin:0;padding:6px 12px 12px;display:grid;gap:10px}
+.qs li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;background:#fff;border:2.5px solid var(--ink);border-radius:12px;padding:10px 12px}
+.qs .n{font-family:Bangers,Impact,sans-serif;font-size:30px;width:44px;height:44px;border-radius:50%;background:var(--charge);border:2.5px solid var(--ink);display:grid;place-items:center}
+.qs b{display:block}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 12px 14px}
+.vs div{border:2.5px solid var(--ink);border-radius:12px;padding:12px;font-size:15px;line-height:1.45}
+.vs .meh{background:#e9e6ef}
+.vs .yes{background:#d8f5ea}
+.vs h4{margin:0 0 6px;font-family:Bangers,Impact,sans-serif;font-size:22px;font-weight:400}
+@media(max-width:460px){.vs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="panel school">
+  <div class="row"><div class="bub c"><span class="who">Chanakya</span>Before you write one line of code, answer my five questions.</div></div>
+  <ol class="qs">
+    <li><span class="n">1</span><span><b>Customer</b>Who has the problem, and what do they struggle with today?</span></li>
+    <li><span class="n">2</span><span><b>Value</b>Does it make money, save money or time, or reduce risk? Roughly how much?</span></li>
+    <li><span class="n">3</span><span><b>Why us</b>What do we know, have or sell that others don't?</span></li>
+    <li><span class="n">4</span><span><b>Smallest proof</b>What is the smallest thing that shows it works?</span></li>
+    <li><span class="n">5</span><span><b>Risks</b>What could kill it: cost, regulation, safety, competition, trust?</span></li>
+  </ol>
+  <div class="vs">
+    <div class="meh"><h4>The engineer's idea</h4>"A chatbot that answers questions about our battery unit."</div>
+    <div class="yes"><h4>The CEO's version</h4>"Suppose some enquiring sites never book the £50,000 assessment because they can't tell if storage fits them. A tool that estimates fit from their energy bills could turn more enquiries into paid assessments. Proof: three real enquiries, compared with what our team concluded."</div>
+  </div>
+  <div class="row end" style="padding-bottom:14px"><div class="bub"><span class="who">You</span>Same tech. But now it has a customer, a number and a test.</div></div>
+</section>
+
+<h2 class="chap"><small>Chapter 6</small>Four Doors</h2>
+<style>
+.hall{background:var(--teal2)}
+.doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:14px 12px}
+.door{background:#fff;border:2.5px solid var(--ink);border-radius:60px 60px 8px 8px;padding:18px 10px 12px;text-align:center;transition:transform .2s;box-shadow:4px 4px 0 var(--ink)}
+.door:hover{transform:translateY(-4px) rotate(-1deg)}
+.door svg{width:44px;height:44px;display:block;margin:0 auto 6px}
+.door h3{margin:0 0 4px;font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:22px;line-height:1.05}
+.door p{margin:0;font-size:13.5px;line-height:1.4}
+@media(max-width:560px){.doors{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="panel hall">
+  <div class="row"><div class="bub c"><span class="who">Chanakya</span>Every good idea walks through at least one of these doors. Choose yours, and say who it serves: a customer, a KCM team or leadership.</div></div>
+  <div class="doors">
+    <div class="door"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="#ffd23f" stroke="#16141a" stroke-width="3"/><text x="22" y="30" text-anchor="middle" font-family="Bangers, Impact" font-size="22" fill="#16141a">£</text></svg><h3>Make money</h3><p>Sell more, or sell something new</p></div>
+    <div class="door"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="#bfe6f0" stroke="#16141a" stroke-width="3"/><path d="M22 10 V22 L30 27" stroke="#16141a" stroke-width="3" fill="none" stroke-linecap="round"/></svg><h3>Save time</h3><p>Kill slow, manual or repeated work</p></div>
+    <div class="door"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4 L38 10 V22 Q38 34 22 40 Q6 34 6 22 V10 Z" fill="#ff6b5b" stroke="#16141a" stroke-width="3"/></svg><h3>Reduce risk</h3><p>Catch what we'd notice too late</p></div>
+    <div class="door"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 5 L32 18 L26 39 H18 L12 18 Z" fill="#8f74ff" stroke="#16141a" stroke-width="3"/></svg><h3>New product</h3><p>Offer something that doesn't exist yet</p></div>
+  </div>
+  <p class="narr" style="color:#fff;padding:0 14px 14px;margin:0">Examples to spark you, not to copy: turn free enquiries into paid assessments faster · draft a site's installation paperwork · flag deck claims with no test data behind them · combine storage and harvesting in one offer.</p>
+</section>
+
+<h2 class="chap"><small>Chapter 7</small>The Week Ahead</h2>
+<style>
+.quest{background:#fde7c9;padding-bottom:6px}
+.stops{list-style:none;margin:0;padding:14px 14px 10px 54px;position:relative}
+.stops::before{content:"";position:absolute;left:30px;top:26px;bottom:30px;border-left:4px dashed var(--ink)}
+.stops li{position:relative;margin:0 0 14px;background:#fff;border:2.5px solid var(--ink);border-radius:12px;padding:10px 14px}
+.stops li::before{content:"";position:absolute;left:-34px;top:12px;width:22px;height:22px;border-radius:50%;background:var(--coral);border:3px solid var(--ink)}
+.stops li.boss::before{background:var(--charge);width:28px;height:28px;left:-37px}
+.stops .when{font-family:Bangers,Impact,sans-serif;font-size:22px;line-height:1;white-space:nowrap}
+.stops p{margin:4px 0 0;font-size:15px}
+.stops .out{display:block;font-size:13.5px;color:var(--muted);margin-top:4px}
+</style>
+<section class="panel quest">
+  <span class="cap">Quest map · 8–12 December</span>
+  <ol class="stops">
+    <li><span class="when">Mon morning · Explore</span><p>Spend 2–3 hours in the Drive as the CEO. Note problems, gaps and ideas.</p><span class="out">Hand in: your notes</span></li>
+    <li><span class="when">Mon afternoon · Pitch</span><p>10 minutes with Sankalp. Agree a scope that fits four days.</p><span class="out">Hand in: one-page pitch</span></li>
+    <li><span class="when">Tue – Thu · Build</span><p>Build the prototype. Short daily standup: done, next, blocked.</p><span class="out">Hand in: commits through pull requests</span></li>
+    <li class="boss"><span class="when">Fri · Demo day</span><p>10-minute demo, then 5 minutes of questions.</p><span class="out">Hand in: prototype + data report</span></li>
+  </ol>
+  <div class="row" style="padding-bottom:14px"><div class="bub c"><span class="who">Chanakya</span>Judged on usefulness, grounding in real data, insight and clear thinking. Polish counts least. And your data report, what was missing, wrong or hard to read, counts as much as the prototype.</div></div>
+</section>
+
+<h2 class="chap"><small>Chapter 8</small>Your Move, CEO</h2>
+<style>
+.finale{background:var(--ink);color:#fff;text-align:center;padding:22px 14px}
+.finale h3{font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:clamp(40px,10vw,64px);line-height:1;margin:6px 0 12px;color:var(--charge)}
+.rules{list-style:none;margin:16px auto;padding:0;max-width:520px;text-align:left;display:grid;gap:8px}
+.rules li{background:#26232c;border-radius:10px;padding:10px 12px;font-size:15px;line-height:1.4}
+.rules b{color:var(--charge)}
+.go{display:inline-block;margin-top:8px;background:var(--coral);color:var(--ink);border:3px solid #fff;border-radius:999px;padding:12px 24px;font-weight:800;text-decoration:none;font-size:17px;min-height:44px}
+.go:hover,.go:focus-visible{background:var(--charge);outline:3px solid #fff;outline-offset:3px}
+</style>
+<section class="panel finale">
+  <svg viewBox="0 0 220 110" width="220" height="110" role="img" aria-label="The CEO badge"><use href="#badge" x="60" y="0" width="100" height="100"/></svg>
+  <h3>Your move, CEO.</h3>
+  <p style="margin:0 auto;max-width:520px">A few laws of the kingdom before you go:</p>
+  <ul class="rules">
+    <li><b>Secrets stay in the kingdom.</b> Everything you read is under your NDA. No files, screenshots or quotes in personal accounts or chats.</li>
+    <li><b>Approved AI tools only</b> for KCM data. Never paste company files into personal or free AI accounts.</li>
+    <li><b>Read-only Drive.</b> Don't move, rename, edit or reshare. Work on copies.</li>
+    <li><b>Your creations belong to KCM,</b> and your code lives in the kusnierz-cm GitHub organisation.</li>
+    <li><b>No real customers.</b> Use their data, not their time.</li>
+    <li><b>Unsure? Ask Sankalp</b> before you use it.</li>
+  </ul>
+  <a class="go" href="https://claude.ai/artifact/XkaPagCBVr4rCjariXZHga">Open the rulebook and templates</a>
+</section>
+
+<p class="narr" style="text-align:center;color:var(--muted);font-size:14px;margin-top:20px">End of Episode 1. Episode 2 airs Friday: your demos.</p>
+</main>
+<script>
+{
+  const els = document.querySelectorAll('.spin, .slide, .drive, #city, #yard, #lab');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => {
+      for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }, { threshold: 0.35 });
+    els.forEach(el => io.observe(el));
+  } else {
+    els.forEach(el => el.classList.add('in'));
+  }
+}
+</script>
+</body>
+</html>
