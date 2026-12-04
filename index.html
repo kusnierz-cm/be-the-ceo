@@ -345,10 +345,89 @@ p.narr{margin:0 0 18px;font-size:17px}
     <li><b>No real customers.</b> Use their data, not their time.</li>
     <li><b>Unsure? Ask Sankalp</b> before you use it.</li>
   </ul>
-  <a class="go" href="https://claude.ai/artifact/XkaPagCBVr4rCjariXZHga">Open the rulebook and templates</a>
+  <a class="go" href="#rulebook">Open the rulebook and templates</a>
 </section>
 
 <p class="narr" style="text-align:center;color:var(--muted);font-size:14px;margin-top:20px">End of Episode 1. Episode 2 airs Friday: your demos.</p>
+
+<style>
+.book{background:var(--paper);border:var(--line) solid var(--ink);border-radius:6px;padding:22px clamp(14px,4vw,28px) 26px;margin-top:30px}
+.book h2{font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:clamp(34px,8vw,48px);line-height:1;margin:0 0 6px}
+.book h3{font:800 20px/1.25 Nunito,sans-serif;margin:26px 0 10px;padding-top:16px;border-top:2px dashed #cfc7bb}
+.book p,.book li{font-size:16px;line-height:1.55}
+.book ul,.book ol{margin:0;padding-left:22px}
+.book li{margin-bottom:6px}
+.tbl{overflow-x:auto;margin:0}
+.tbl table{border-collapse:collapse;width:100%;font-size:15px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #e3ddd3}
+.tbl th{background:var(--charge);font-weight:800}
+.tbl td:first-child{font-weight:800;white-space:nowrap}
+.tpl{position:relative;margin:10px 0 0}
+.tpl pre{background:#16141a;color:#f4f1ea;border-radius:10px;padding:16px;margin:0;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.copy{position:absolute;top:8px;right:8px;background:var(--charge);border:2px solid #fff;border-radius:8px;padding:6px 12px;font:800 14px Nunito,sans-serif;cursor:pointer;min-height:36px}
+.copy:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media(max-width:600px){.tbl td:first-child{white-space:normal}}
+</style>
+<section class="book" id="rulebook" aria-labelledby="rb-title">
+  <h2 id="rb-title">The Rulebook</h2>
+  <p style="margin:0;color:var(--muted)">Everything you need for the week, in one place. Come back to it any time.</p>
+
+  <h3>The laws of the kingdom</h3>
+  <ul>
+    <li><b>Confidentiality:</b> everything you read is covered by your NDA. Nothing leaves KCM: no screenshots, files or quotes in personal accounts, posts or chats.</li>
+    <li><b>AI tools:</b> use only the company's approved AI tools for KCM data. Never paste company files into personal or free AI accounts.</li>
+    <li><b>Read-only:</b> don't move, rename, edit or reshare anything in the Drive. Work on copies.</li>
+    <li><b>Your work belongs to KCM:</b> ideas, code and designs you produce this week are KCM's.</li>
+    <li><b>Code lives in the kusnierz-cm GitHub organisation,</b> in a repo or folder named after your idea, and goes in through pull requests like all our work.</li>
+    <li><b>No real customers:</b> don't contact customers, partners or suppliers. Use their data, not their time.</li>
+    <li><b>Ask early:</b> if you're unsure whether something is sensitive or allowed, ask Sankalp before you use it.</li>
+  </ul>
+
+  <h3>The week and what you hand in</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>When</th><th>What you do</th><th>Hand in</th></tr></thead>
+    <tbody>
+      <tr><td>Mon 8 Dec, morning</td><td>Explore the Drive for 2–3 hours as the CEO. Note problems, gaps and ideas.</td><td>Your notes</td></tr>
+      <tr><td>Mon 8 Dec, afternoon</td><td>Pitch your idea to Sankalp in 10 minutes. Agree a scope that fits four days.</td><td>One-page pitch</td></tr>
+      <tr><td>Tue 9 – Thu 11 Dec</td><td>Build the prototype. Short daily standup: done, next, blocked.</td><td>Commits through pull requests</td></tr>
+      <tr><td>Fri 12 Dec</td><td>Demo for 10 minutes, then 5 minutes of questions.</td><td>Prototype + data report</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>How your work is judged</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Criterion</th><th>What we look for</th></tr></thead>
+    <tbody>
+      <tr><td>Usefulness to KCM</td><td>A real problem, a clear customer, a believable value</td></tr>
+      <tr><td>Grounded in our data</td><td>Built on what's actually in the Drive, with sources</td></tr>
+      <tr><td>Insight</td><td>What you learned about the business and the data</td></tr>
+      <tr><td>Quality of thinking</td><td>Honest risks, a sensible scope, clear trade-offs</td></tr>
+      <tr><td>The prototype</td><td>It works for the core case; polish counts least</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Template: one-page pitch (Monday)</h3>
+  <p style="margin:0">Copy it into your own doc and keep it to one page.</p>
+  <div class="tpl"><button class="copy" type="button" data-for="t-pitch">Copy</button><pre id="t-pitch"># Idea name
+
+The problem: Who has it, and what does it cost them today?
+The customer: A KCM customer, a KCM team, or leadership?
+The value: Make money / save money or time / reduce risk / new product. Roughly how much?
+Why KCM: What do we know, have or sell that makes us the right ones to do this?
+Evidence: 2-3 files in the Drive that show the problem is real (folder + file name).
+The prototype: What it will do by Friday, and what it won't.
+Risks: What could make this fail?</pre></div>
+
+  <h3>Template: data report (Friday)</h3>
+  <p style="margin:0">It counts as much as the prototype: it shows us how to organise KCM's knowledge for everything we build next.</p>
+  <div class="tpl"><button class="copy" type="button" data-for="t-data">Copy</button><pre id="t-data"># Data report: Idea name
+
+Data I used: Folders and files, and what each gave me.
+Data I needed but couldn't find: What was missing?
+Data that was wrong or contradictory: Where did files disagree, or look out of date?
+Hard to use: Formats or files that were difficult to read or parse.
+If KCM's data were perfect, this would also be possible: One or two sentences.</pre></div>
+</section>
 </main>
 <script>
 {
@@ -361,6 +440,20 @@ p.narr{margin:0 0 18px;font-size:17px}
   } else {
     els.forEach(el => el.classList.add('in'));
   }
+  document.querySelectorAll('.copy').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const pre = document.getElementById(btn.dataset.for);
+      try {
+        await navigator.clipboard.writeText(pre.textContent);
+        btn.textContent = 'Copied';
+      } catch (e) {
+        const r = document.createRange(); r.selectNodeContents(pre);
+        const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        btn.textContent = 'Selected: press Ctrl+C';
+      }
+      setTimeout(() => { btn.textContent = 'Copy'; }, 2500);
+    });
+  });
 }
 </script>
 </body>
